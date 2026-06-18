@@ -1,0 +1,15 @@
+[package]
+name = "b20_bridge"
+version = "1.0.0"
+edition = "2021"
+description = "B20 BASE BRIDGE - Substrato 4004"
+authors = ["Arquiteto ORCID 0009-0005-2697-4668"]
+
+[dependencies]
+ethers = "2.0.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+sha2 = "0.10"
+hex = "0.4"
+chrono = "0.4"
