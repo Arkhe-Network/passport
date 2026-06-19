@@ -40,3 +40,8 @@ schemas/.env.yarn
 __pycache__/
 *.pyc
 target/
+
+
+# Added by cargo
+
+/target
